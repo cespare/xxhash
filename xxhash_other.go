@@ -1,5 +1,5 @@
-//go:build (!amd64 && !arm64) || appengine || !gc || purego
-// +build !amd64,!arm64 appengine !gc purego
+//go:build (!amd64 && !arm64) || (arm64 && !go1.15) || !gc || purego
+// +build !amd64,!arm64 arm64,!go1.15 !gc purego
 
 package xxhash
 
