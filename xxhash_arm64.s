@@ -1,8 +1,9 @@
-//go:build !appengine && gc && !purego
-// +build !appengine
+//go:build go1.15 && gc && !purego
+// +build go1.15
 // +build gc
 // +build !purego
 
+// The ARM64 assembler supports PCALIGN starting in Go 1.15.
 #include "textflag.h"
 
 // Registers:

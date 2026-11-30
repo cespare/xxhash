@@ -1,6 +1,3 @@
-//go:build !appengine
-// +build !appengine
-
 package xxhash
 
 import (

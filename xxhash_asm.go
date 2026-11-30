@@ -1,6 +1,5 @@
-//go:build (amd64 || arm64) && !appengine && gc && !purego
-// +build amd64 arm64
-// +build !appengine
+//go:build (amd64 || (arm64 && go1.15)) && gc && !purego
+// +build amd64 arm64,go1.15
 // +build gc
 // +build !purego
 

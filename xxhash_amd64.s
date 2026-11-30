@@ -1,5 +1,4 @@
-//go:build !appengine && gc && !purego
-// +build !appengine
+//go:build gc && !purego
 // +build gc
 // +build !purego
 
